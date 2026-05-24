@@ -1,0 +1,1 @@
+path=C:\Java\jdk1.6.0_16\bin;%path%
